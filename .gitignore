@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Output / generated files
+vip.txt
+vip.csv
+
+# Optional: large datasets (uncomment if you DON'T want CSV in repo)
+# vehicles.csv
